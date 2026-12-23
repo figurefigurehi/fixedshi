@@ -1,0 +1,4 @@
+name: ShadowTotem
+version: 1.0
+main: me.shadowtotem.ShadowTotem
+api-version: "1.21"
